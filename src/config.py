@@ -2,7 +2,7 @@ import os
 
 # Paths
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-MODEL_PATH = os.path.join(BASE_DIR, "models", "soc_agent_v2_FINAL.zip")
+MODEL_PATH = os.path.join(BASE_DIR, "models", "soc_agent_v3_robust_memory_FINAL.zip")
 
 # Action Definitions
 SOC_ACTIONS = {

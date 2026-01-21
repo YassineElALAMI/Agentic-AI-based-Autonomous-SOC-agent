@@ -16,7 +16,7 @@ class FrameStacker:
     def update(self, obs):
         self.frames.append(obs)
         # Concatenate frames to match the shape (1552,) expected by the model
-        return_(np.concatenate(list(self.frames)).astype(np.float32))
+        return (np.concatenate(list(self.frames)).astype(np.float32))
 
     def reset(self):
         self.frames = deque([np.zeros(self.input_shape) for _ in range(self.n_stack)], maxlen=self.n_stack)
